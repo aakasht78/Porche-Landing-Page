@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body{
+    height: 100%;
+    width: 100%;
+    font-family: fon1;
+}
+@font-face {
+    font-family: fon1;
+    src: url(./Item/Lambotype-Variable.woff);
+}
+@font-face {
+    font-family: LogoFont;
+    src: url(./Item/La\ Macchina.ttf);
+}
+@keyframes scroll{
+    from{
+        transform: translateX(0);
+    }
+    to{
+        transform: translateX(-10%);
+    }
+}
+#main{
+    height: 100%;
+    width: 100%;
+    background-image: url("https://prs.porsche.com/iod/image/WW/992812/1/N4Igxg9gdgZglgcxALlAQynAtmgLnaAZxQG0BdAGnDSwFMAnNFUOAExRFoA9cBaAC0T9e9Wmnq8ANrRi4QVCAAd8RZiABu4uBjnIQrWoQDWuJSAC+5qrSjq49aHSi6W7PQHU4UVgBUArlBQtJLyIEoqUMSollSSQvhQSKggbBwAIgCCAJqh4QSRzDEgig6sfmAuKW4gAJw1AEwAHACM9bnK+VGgkLCIpCAADACSAMyhAwByAKzjEwBC4wAKNeMAiuM+AMKhzWNUzXMAajsAMgDKOxN7IM0TAKI7iwM7PtfNABpt++-rVPWbMz+ACkFn9Ds1QvV3M8qCMAGIZUIjAASiNhQJWsNWPiRAFU0SAACwAcThoUJQwAbOSTtSqITcWSqFNmgSpkCIcyANIXZnvbZUSlzAmUu4PQVwmEgSlw9yhSmjeVczHSiYTeWrQHSgBKAul7wJAHYMlzQobkSczVzroafEyQIbccTQo0hjiqI0JoaXT5OSBGodnVQalM0qEahkw8GgQSaotrjVDqbg+53bUAFrikCbeq-EB3AYEu4AWWucOL3qocPTUuJzT1xOR12JPlr4NCQ3c1yBd2uXMaeq5GS+IC5q2uJxbaW1lqoxeai1Cq0JedWyL9qyBdJAq1WUtW2pVq0O11xQxHuPe28OcJHhxOd+1UsOPi1h3chJAlHAEACuHoACeHDuHKVBYBABiSFkYj0Cg9QDPUhqWFYICELQuAJAgXQgDAED0DguggAAVootBIFQ-4YIQijiDYugwGgkhoZYQA?clientId=modelpage");
+    background-size: cover;
+    border-radius: 5px;
+}
+#nav{
+    height: 50px;
+    width: 100%;
+    background-color: transparent;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    /* position: sticky;
+    top: 1px; */
+}
+#nav a{
+    color: white;
+    text-decoration: none;
+    gap: 2px;
+    padding: 2px;
+}
+#main h2{
+    color: white;
+    font-family: LogoFont;
+    font-size: 100px;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 100px;
+    position: sticky;
+    top: 0.1px;
+}
+.slider{
+    width: 100%;
+    overflow: hidden;
+}
+
+#cards{
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    width: max-content;
+    animation: scroll 10s linear infinite;
+}
+
+#cards:hover{
+    animation-play-state: paused;
+    cursor: pointer;    
+}
+
+.card{
+    margin: 40px;
+    padding: 50px;
+    height: 350px;
+    width: 250px;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+    border: 0.1px solid rgba(0, 0, 0, 0.418);
+    box-shadow: 10px 10px 25px rgb(150, 151, 151);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-direction: column;
+    flex-shrink: 0;
+}
+.card:hover{
+    box-shadow: 5px 5px 20px rgba(65, 70, 66, 0.925);
+}
+.card img{
+    height: 120px;
+    width: 120px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+.card h2{
+    font-family:LogoFont ;
+    font-size: 26px;
+    font-weight: 1000;
+}
+.card p{
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 600;
+    color: #888;
+    text-align: center;
+}
+.card button{
+    border: none;
+    font-size: 18px;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.card button:hover{
+    background-color: black;
+    color: white;
+    font-size: 18px;
+}
+#lowerimg{
+    height: 60%;
+    width: 100%;
+    background-image: url("https://a.storyblok.com/f/322327/2616x712/d6633ff9e2/911-gt3-side.png/m/1800x490/smart/filters:format(avif)?dpl=dpl_8QaSBfqpt3xY8VHUKMvqSvG1vC2X");
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+#footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer h3{
+    font-family: LogoFont;
+}
